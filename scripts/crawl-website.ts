@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { appendFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -19,6 +19,22 @@ const MINIMUM_FULL_CRAWL_PAGES = 50;
 const MAXIMUM_FAILURE_RATIO = 0.25;
 const REQUEST_TIMEOUT_MS = 15_000;
 const REQUEST_DELAY_MS = 300;
+const REQUEST_ATTEMPTS = 4;
+const RETRY_BASE_DELAY_MS = 2_000;
+const MAX_RETRY_DELAY_MS = 30_000;
+
+export type CrawlRequestNote = { url: string; result: string };
+
+/**
+ * Diagnostics that are not part of the committed crawl report: discovery
+ * results (robots.txt, sitemaps) and every retried request. They are printed,
+ * added to the GitHub job summary, and written to CRAWL_DIAGNOSTICS_PATH so a
+ * failed CI run explains itself.
+ */
+const diagnostics = {
+  discovery: [] as CrawlRequestNote[],
+  retries: [] as CrawlRequestNote[],
+};
 
 const SEED_URLS = [
   "https://elachee.org/",
@@ -498,9 +514,11 @@ export function extractWebsiteSource(
 async function fetchWithRetry(url: string): Promise<Response> {
   const requestUrl = requireElacheeFetchUrl(url);
   let lastError: unknown;
-  for (let attempt = 0; attempt < 2; attempt += 1) {
+  let lastResponse: Response | undefined;
+  for (let attempt = 0; attempt < REQUEST_ATTEMPTS; attempt += 1) {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+    let retryAfterMs: number | undefined;
     try {
       const response = await fetch(requestUrl, {
         headers: {
@@ -511,16 +529,59 @@ async function fetchWithRetry(url: string): Promise<Response> {
         signal: controller.signal,
       });
       requireElacheeFetchUrl(response.url);
-      if (response.ok || response.status < 500) return response;
+      if (!isRetryableStatus(response.status)) return response;
+      // Rate limiting / transient blocking (429, 403 from a WAF, 5xx):
+      // back off and try again instead of counting the page as failed.
+      lastResponse = response;
       lastError = new Error(`HTTP ${response.status}`);
+      retryAfterMs = parseRetryAfterMs(response.headers.get("retry-after"));
+      await response.body?.cancel().catch(() => undefined);
     } catch (error: unknown) {
       lastError = error;
     } finally {
       clearTimeout(timeout);
     }
-    if (attempt === 0) await sleep(500);
+    if (attempt < REQUEST_ATTEMPTS - 1) {
+      const backoffMs = RETRY_BASE_DELAY_MS * 2 ** attempt;
+      const delayMs = Math.min(
+        Math.max(retryAfterMs ?? 0, backoffMs),
+        MAX_RETRY_DELAY_MS,
+      );
+      const reason = lastError instanceof Error ? describeError(lastError) : "Request failed";
+      diagnostics.retries.push({
+        url,
+        result: `attempt ${attempt + 1}/${REQUEST_ATTEMPTS}: ${reason}; retrying in ${Math.round(delayMs / 1000)}s`,
+      });
+      process.stderr.write(`Retrying ${url} (${reason}) in ${Math.round(delayMs / 1000)}s\n`);
+      await sleep(delayMs);
+    }
   }
+  // A final non-OK HTTP response is returned so the caller records its status.
+  if (lastResponse) return lastResponse;
   throw lastError instanceof Error ? lastError : new Error("Request failed");
+}
+
+/** Includes the underlying network cause (e.g. ECONNRESET, ENOTFOUND, timeout). */
+export function describeError(error: Error): string {
+  if (error.name === "AbortError") return `Timed out after ${REQUEST_TIMEOUT_MS / 1000}s`;
+  const cause = (error as Error & { cause?: unknown }).cause;
+  if (cause instanceof Error) {
+    const code = (cause as Error & { code?: string }).code;
+    return `${error.message} (${code ? `${code}: ` : ""}${cause.message})`;
+  }
+  return error.message;
+}
+
+export function isRetryableStatus(status: number): boolean {
+  return status === 403 || status === 408 || status === 429 || status >= 500;
+}
+
+export function parseRetryAfterMs(value: string | null): number | undefined {
+  if (!value) return undefined;
+  const seconds = Number(value.trim());
+  if (Number.isFinite(seconds)) return Math.max(0, seconds * 1000);
+  const date = Date.parse(value);
+  return Number.isNaN(date) ? undefined : Math.max(0, date - Date.now());
 }
 
 async function discoverSitemapUrls(
@@ -541,13 +602,20 @@ async function discoverSitemapUrls(
     visitedSitemaps.add(sitemapUrl);
     try {
       const response = await fetchWithRetry(sitemapUrl);
-      if (!response.ok) continue;
+      if (!response.ok) {
+        diagnostics.discovery.push({ url: sitemapUrl, result: `HTTP ${response.status}` });
+        continue;
+      }
       const xml = await response.text();
       const $ = load(xml, { xmlMode: true });
       const locations = $("loc")
         .toArray()
         .map((element) => $(element).text().trim())
         .filter(Boolean);
+      diagnostics.discovery.push({
+        url: sitemapUrl,
+        result: `HTTP ${response.status}, ${locations.length} <loc> entries`,
+      });
       if ($("sitemapindex").length > 0) {
         sitemapQueue.push(
           ...locations.filter((url) => canonicalizeElacheeUrl(url) !== undefined),
@@ -559,10 +627,15 @@ async function discoverSitemapUrls(
           if (pageUrls.size >= maxCandidates) break;
         }
       }
-    } catch {
+    } catch (error: unknown) {
       // Sitemap discovery is optional; the same-origin link crawl continues.
+      diagnostics.discovery.push({
+        url: sitemapUrl,
+        result: error instanceof Error ? describeError(error) : "Request failed",
+      });
+    } finally {
+      await sleep(REQUEST_DELAY_MS);
     }
-    await sleep(REQUEST_DELAY_MS);
   }
   return [...pageUrls];
 }
@@ -597,8 +670,20 @@ export async function crawlWebsite(
   try {
     const robotsResponse = await fetchWithRetry(robotsUrl);
     if (robotsResponse.ok) robots = parseRobotsTxt(await robotsResponse.text());
-  } catch {
+    diagnostics.discovery.push({
+      url: robotsUrl,
+      result: `HTTP ${robotsResponse.status}${
+        robotsResponse.ok
+          ? `, ${robots.disallows.length} disallow rule(s): ${robots.disallows.join(" ") || "none"}`
+          : ""
+      }`,
+    });
+  } catch (error: unknown) {
     // An unavailable robots file is treated as allowing public pages.
+    diagnostics.discovery.push({
+      url: robotsUrl,
+      result: error instanceof Error ? describeError(error) : "Request failed",
+    });
   }
 
   const sitemapSeeds = [
@@ -716,10 +801,13 @@ export async function crawlWebsite(
     } catch (error: unknown) {
       failedPages.push({
         url: current,
-        reason: error instanceof Error ? error.message : "Request failed",
+        reason: error instanceof Error ? describeError(error) : "Request failed",
       });
+    } finally {
+      // Runs even when a branch above `continue`s, so failed pages are
+      // throttled too instead of being fetched back to back.
+      await sleep(REQUEST_DELAY_MS);
     }
-    await sleep(REQUEST_DELAY_MS);
   }
 
   const merged = mergePreviouslyApprovedSources({
@@ -759,6 +847,110 @@ export async function crawlWebsite(
       totalIndexed: collapsedSources.length,
     },
   };
+}
+
+export function summarizeFailureReasons(
+  failedPages: CrawlPageNote[],
+): Array<{ reason: string; count: number }> {
+  const counts = new Map<string, number>();
+  for (const failure of failedPages) {
+    counts.set(failure.reason, (counts.get(failure.reason) ?? 0) + 1);
+  }
+  return [...counts]
+    .map(([reason, count]) => ({ reason, count }))
+    .sort((a, b) => b.count - a.count || a.reason.localeCompare(b.reason));
+}
+
+async function reportCrawlDiagnostics(
+  report: Awaited<ReturnType<typeof crawlWebsite>>["report"],
+  error?: unknown,
+): Promise<void> {
+  const fetched = report.totalIndexed - report.retainedPages.length;
+  const reasons = summarizeFailureReasons(report.failedPages);
+  const outcome = error
+    ? `FAILED: ${error instanceof Error ? error.message : String(error)}`
+    : "OK";
+  const lines = [
+    `Crawl result: ${outcome}`,
+    `Pages fetched: ${fetched}, failed: ${report.failedPages.length}, retained from last crawl: ${report.retainedPages.length}, robots-blocked: ${report.blockedPages.length}, retried requests: ${diagnostics.retries.length}`,
+    "Discovery:",
+    ...diagnostics.discovery.map((note) => `  ${note.url} — ${note.result}`),
+  ];
+  if (reasons.length > 0) {
+    lines.push(
+      "Failures by reason:",
+      ...reasons.map(({ reason, count }) => `  ${count} × ${reason}`),
+      "Failed pages:",
+      ...report.failedPages.map((failure) => `  ${failure.url} — ${failure.reason}`),
+    );
+  }
+  if (error || report.failedPages.length > 0 || diagnostics.retries.length > 0) {
+    process.stderr.write(`${lines.join("\n")}\n`);
+  }
+
+  const diagnosticsPath = process.env.CRAWL_DIAGNOSTICS_PATH;
+  if (diagnosticsPath) {
+    await mkdir(path.dirname(diagnosticsPath), { recursive: true });
+    await writeFile(
+      diagnosticsPath,
+      `${JSON.stringify(
+        {
+          outcome,
+          crawledAt: report.crawledAt,
+          counts: {
+            fetched,
+            failed: report.failedPages.length,
+            retained: report.retainedPages.length,
+            blocked: report.blockedPages.length,
+            retries: diagnostics.retries.length,
+          },
+          failuresByReason: reasons,
+          discovery: diagnostics.discovery,
+          failedPages: report.failedPages,
+          retries: diagnostics.retries,
+          retainedPages: report.retainedPages,
+          blockedPages: report.blockedPages,
+        },
+        null,
+        2,
+      )}\n`,
+      "utf8",
+    );
+  }
+
+  const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+  if (summaryPath && (error || report.failedPages.length > 0)) {
+    const cell = (value: string) => value.replace(/\|/g, "\\|");
+    const summary = [
+      `### Website crawl ${error ? "failed" : "completed with page failures"}`,
+      "",
+      `**${cell(outcome)}**`,
+      "",
+      `Fetched ${fetched} · failed ${report.failedPages.length} · retained ${report.retainedPages.length} · robots-blocked ${report.blockedPages.length} · retried requests ${diagnostics.retries.length}`,
+      "",
+      "| Discovery URL | Result |",
+      "| --- | --- |",
+      ...diagnostics.discovery.map((note) => `| ${cell(note.url)} | ${cell(note.result)} |`),
+      "",
+      ...(reasons.length > 0
+        ? [
+            "| Failure reason | Pages |",
+            "| --- | --- |",
+            ...reasons.map(({ reason, count }) => `| ${cell(reason)} | ${count} |`),
+            "",
+            "<details><summary>Failed pages</summary>",
+            "",
+            ...report.failedPages.map(
+              (failure) => `- ${failure.url} — ${cell(failure.reason)}`,
+            ),
+            "",
+            "</details>",
+            "",
+          ]
+        : []),
+    ];
+    await appendFile(summaryPath, `${summary.join("\n")}\n`, "utf8");
+  }
 }
 
 async function main() {
@@ -815,7 +1007,13 @@ async function main() {
     previousSources,
     approvedRemovalUrls,
   );
-  assertSafeCrawlSnapshot(sources, report);
+  try {
+    assertSafeCrawlSnapshot(sources, report);
+  } catch (error: unknown) {
+    await reportCrawlDiagnostics(report, error);
+    throw error;
+  }
+  await reportCrawlDiagnostics(report);
 
   await rm(websiteDir, { recursive: true, force: true });
   await mkdir(websiteDir, { recursive: true });

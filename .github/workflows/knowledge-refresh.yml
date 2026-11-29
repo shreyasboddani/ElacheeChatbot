@@ -89,8 +89,22 @@ jobs:
         run: npm ci
 
       - name: Crawl, prepare, and verify public website content
+        id: crawl
         if: steps.daily_guard.outputs.run == 'true'
+        env:
+          # Per-page failures, retries, and robots/sitemap results. Kept out of
+          # the repository; uploaded below when the crawl fails.
+          CRAWL_DIAGNOSTICS_PATH: ${{ runner.temp }}/crawl-diagnostics/crawl-diagnostics.json
         run: npm run knowledge:refresh
+
+      - name: Upload crawl diagnostics
+        if: failure() && steps.crawl.outcome == 'failure'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: crawl-diagnostics-${{ github.run_id }}
+          path: ${{ runner.temp }}/crawl-diagnostics/
+          if-no-files-found: warn
+          retention-days: 30
 
       - name: Detect meaningful corpus changes
         id: changes

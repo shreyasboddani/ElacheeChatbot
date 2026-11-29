@@ -6,9 +6,13 @@ import {
   extractWebsiteSource,
   isAllowedByRobots,
   isCalendarPaginationLink,
+  describeError,
   isCrawlableUrl,
+  isRetryableStatus,
   parseApprovedRemovalUrls,
+  parseRetryAfterMs,
   parseRobotsTxt,
+  summarizeFailureReasons,
 } from "../scripts/crawl-website";
 import { hasConflictingVisitorCenterHours } from "../src/lib/knowledge/schedule-conflicts";
 import type { WebsiteSource } from "../src/lib/knowledge/types";
@@ -237,5 +241,48 @@ describe("widget and crawler boundaries", () => {
         ],
       }),
     ).toThrow("Duplicate approved removal");
+  });
+});
+
+describe("crawler retry policy", () => {
+  it("retries rate limiting, transient blocking, and server errors only", () => {
+    for (const status of [403, 408, 429, 500, 502, 503]) {
+      expect(isRetryableStatus(status)).toBe(true);
+    }
+    for (const status of [200, 301, 404, 410]) {
+      expect(isRetryableStatus(status)).toBe(false);
+    }
+  });
+
+  it("parses Retry-After seconds and dates", () => {
+    expect(parseRetryAfterMs(null)).toBeUndefined();
+    expect(parseRetryAfterMs("5")).toBe(5000);
+    expect(parseRetryAfterMs("not a date")).toBeUndefined();
+    const future = new Date(Date.now() + 10_000).toUTCString();
+    expect(parseRetryAfterMs(future)).toBeGreaterThan(0);
+  });
+});
+
+describe("crawler failure reporting", () => {
+  it("groups failed pages by reason, most common first", () => {
+    expect(
+      summarizeFailureReasons([
+        { url: "https://elachee.org/a/", reason: "HTTP 403" },
+        { url: "https://elachee.org/b/", reason: "HTTP 429" },
+        { url: "https://elachee.org/c/", reason: "HTTP 403" },
+      ]),
+    ).toEqual([
+      { reason: "HTTP 403", count: 2 },
+      { reason: "HTTP 429", count: 1 },
+    ]);
+  });
+
+  it("includes the network cause behind a failed fetch", () => {
+    const cause = Object.assign(new Error("socket hang up"), { code: "ECONNRESET" });
+    expect(describeError(new TypeError("fetch failed", { cause }))).toBe(
+      "fetch failed (ECONNRESET: socket hang up)",
+    );
+    const abort = Object.assign(new Error("aborted"), { name: "AbortError" });
+    expect(describeError(abort)).toMatch(/^Timed out after/);
   });
 });
