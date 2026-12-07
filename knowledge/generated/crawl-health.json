@@ -1,6 +1,11 @@
 {
   "maxPages": 150,
   "totalIndexed": 79,
-  "retainedPages": [],
+  "retainedPages": [
+    {
+      "url": "https://elachee.org/our-team",
+      "reason": "HTTP 404"
+    }
+  ],
   "approvedRemovedPages": []
 }

@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://elachee.org",
-  "crawledAt": "2026-11-18T18:13:50.315Z",
+  "crawledAt": "2026-12-07T22:58:48.685Z",
   "maxPages": 150,
   "indexedPages": [
     {
@@ -478,7 +478,12 @@
       "fetchedAt": "2026-10-29T16:12:54.704Z"
     }
   ],
-  "failedPages": [],
+  "failedPages": [
+    {
+      "url": "https://elachee.org/our-team",
+      "reason": "HTTP 404"
+    }
+  ],
   "duplicatePages": [
     {
       "url": "https://elachee.org/resources/hours",
@@ -634,7 +639,12 @@
     }
   ],
   "blockedPages": [],
-  "retainedPages": [],
+  "retainedPages": [
+    {
+      "url": "https://elachee.org/our-team",
+      "reason": "HTTP 404"
+    }
+  ],
   "approvedRemovedPages": [],
   "totalIndexed": 79
 }
