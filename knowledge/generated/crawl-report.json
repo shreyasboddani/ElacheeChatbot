@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://elachee.org",
-  "crawledAt": "2026-12-07T22:58:48.685Z",
+  "crawledAt": "2026-12-10T00:11:53.606Z",
   "maxPages": 150,
   "indexedPages": [
     {
@@ -253,7 +253,7 @@
       "id": "web-join-our-team-fe57cdaa",
       "title": "Join Our Team",
       "url": "https://elachee.org/join-our-team",
-      "fetchedAt": "2026-09-22T19:11:33.356Z"
+      "fetchedAt": "2026-12-10T00:10:38.636Z"
     },
     {
       "id": "web-memberships-2a3ecf3e",

@@ -3,7 +3,7 @@
 Source ID: web-join-our-team-fe57cdaa
 Source type: official_website
 Canonical URL: https://elachee.org/join-our-team
-Fetched at: 2026-09-22T19:11:33.356Z
+Fetched at: 2026-12-10T00:10:38.636Z
 
 ## Page content
 
@@ -71,8 +71,15 @@ At Elachee Nature Science Center, we’re more than a workplace. We’re a missi
 Why Work at Elachee?
 We’re Always Looking for Great People
 While we post open positions as they become available, we’re always eager to connect with individuals who share our passion for nature, education, and community engagement. If you’re interested in working with Elachee, whether now or in the future, we invite you to join us.
-Express Interest
-Submit the form below and we’ll be in touch as opportunities arise.
+Current Opportunities
+Elachee is currently seeking enthusiastic individuals to serve as Naturalists for our school and public programs. This position will provide quality environmental education and recreation programs for visitors. The successful candidate will demonstrate exceptional customer service skills, a commitment to promoting enjoyment of the outdoors, and an ability to provide programming in a variety of settings.
+Part-time with an average of 10-15 hours per week conducting 3-4 hour programs
+Schedule: Primarily Monday-Friday 7:30-1:30, with some evening or weekend work
+Pay: $14-$18 per hour
+Some college attendance or equivalent experience required; college degree in education, science or a related field is preferred.
+Must meeet background check requirements.
+For consideration, you will be asked to submit a cover letter, resume, and three professional references.
+Submit the form below and we’ll be in touch.
 Elachee Nature Science Center is an equal opportunity employer and prohibits any discrimination on the basis of race, sex, creed, color, religion, national or ethnic origin, political affiliation, age, disability, marital status, family responsibilities or sexual orientation.
 
 ## Relevant links
@@ -117,6 +124,7 @@ Elachee Nature Science Center is an equal opportunity employer and prohibits any
 - Become a Member: https://elachee.org/memberships
 - https://elachee.org/join-our-team: https://elachee.org/join-our-team
 - Back to top: https://elachee.org/join-our-team
+- View Current Opportunities: https://elachee.org/join-our-team
 - Interested in Joining Us?: https://elachee.org/join-our-team
 - About Us: https://elachee.org/about-us
 - Privacy Policy: https://elachee.org/privacy-policy
