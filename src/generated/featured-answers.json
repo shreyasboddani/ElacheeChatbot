@@ -1,13 +1,13 @@
 {
-  "corpusFingerprint": "e516c09f35ae0ac3ee0108b9007bf432f4fd6aa57e6a79905cdb925cb98b34bb",
-  "generatedAt": "2026-12-10T00:14:04.872Z",
+  "corpusFingerprint": "aef19cc4434a9ff1c96e3d73e0ad3fd80a443323ae08fb870a62d15e78e3a2ae",
+  "generatedAt": "2026-12-13T02:04:15.936Z",
   "answers": [
     {
       "language": "en",
       "question": "What days and times is Elachee Nature Science Center open for exhibits, and what are the separate Chicopee Woods trail hours? Include admission and parking costs separately.",
       "response": {
         "status": "answered",
-        "answer": "Elachee Nature Science Center and its exhibits are open Wednesday through Friday from 12 PM to 3 PM, and Saturday from 10 AM to 4 PM (closed Sunday through Tuesday).\n\nThe Chicopee Woods Nature Preserve trails are open daily from 7 AM to sunset.\n\n**Admission Costs (per person, ages 4+):**\n* $10 per person\n* $50 maximum per family\n* Free for members\n\n**Parking Costs (managed by Chicopee Woods Area Park Commission):**\n* $5 per vehicle\n* $10 per van or bus\n* $50 for an annual pass\n* Free for members (who receive a free annual parking pass)",
+        "answer": "Elachee Nature Science Center and its exhibits are open Wednesday through Friday from 12 PM to 3 PM and Saturday from 10 AM to 4 PM (closed Sunday through Tuesday).\n\nThe Chicopee Woods Nature Preserve hiking trails operate on a separate schedule and are open daily from 7 AM to sunset.\n\n* **Admission (Exhibits):** $10 per person for ages 4 and older, with a family maximum of $50; admission is free for Elachee members. Special programs or activities may have separate fees.\n* **Parking Fees:** Managed by the Chicopee Woods Area Park Commission, parking is $5 per standard vehicle ($10 for 15-passenger vans and buses). An annual parking pass is $50, and Elachee members receive a free annual parking pass. Trail access itself is free.",
         "sources": [
           {
             "id": "web-visit-d7e65d48",
@@ -19,6 +19,12 @@
             "id": "web-parking-admissions-b045aeb5",
             "title": "Parking & Admissions",
             "url": "https://elachee.org/parking-admissions",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-about-us-81d1aaac",
+            "title": "About Us",
+            "url": "https://elachee.org/about-us",
             "sourceType": "official_website"
           }
         ],
@@ -30,12 +36,24 @@
       "question": "Which Chicopee Woods trail suits a short or stroller-friendly walk, and which trails are longer or harder? Are dogs allowed?",
       "response": {
         "status": "answered",
-        "answer": "The 0.4-mile Geiger Trail is paved, features storybook kiosks, and is the specific stroller-suitable route. For short walks, options include the Ed Dodd Loop (0.64 miles) and Elachee Creek Loop (0.42 miles), though both have steep sections.\n\nLonger or harder routes include the moderate Bridge Loop (2.91 miles) and Lake Loop (3.0 miles), as well as the Chicopee Backcountry Trail (4.26 miles), which is a moderate-to-difficult point-to-point trail featuring steep terrain and creek crossings.\n\nDogs are permitted on the hiking trails on Sundays only and must follow local leash laws.",
+        "answer": "For a short or stroller-friendly walk, the Geiger Trail is a 0.4-mile paved path featuring storybook kiosks. Other short options include the Ed Dodd Loop (0.64 miles), Elachee Creek Loop (0.42 miles), Ridge Trail (0.35 miles), and Upland Trail (0.65 miles), though these feature steeper sections.\n\nLonger and more challenging routes include the Bridge Loop (2.91 miles) and Lake Loop (3 miles), both moderate loops featuring stream crossings or an earthen dam. The Chicopee Backcountry Trail is the longest and most difficult at 4.26 miles, offering a strenuous point-to-point hike with steep terrain and creek crossings.\n\nDogs are permitted on the hiking trails on Sundays only and must follow local leash laws.",
         "sources": [
           {
             "id": "web-visit-hiking-trails-ca925545",
             "title": "Hiking Trails",
             "url": "https://elachee.org/visit/hiking-trails",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-5-must-see-trails-for-walking-and-hiking-in-georgia-f1661c74",
+            "title": "5 MUST-SEE Trails for Walking and Hiking in Georgia",
+            "url": "https://elachee.org/5-must-see-trails-for-walking-and-hiking-in-georgia",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-about-us-81d1aaac",
+            "title": "About Us",
+            "url": "https://elachee.org/about-us",
             "sourceType": "official_website"
           }
         ],
@@ -47,134 +65,7 @@
       "question": "Which Elachee program fits my child's age—Sprouts, Nature Academy, Camp Elachee, or Homeschool Programs—and where can I check current dates and registration?",
       "response": {
         "status": "answered",
-        "answer": "Elachee offers several nature-based programs tailored to different age groups:\n\n* **Sprouts:** Monthly caregiver-and-child nature play for toddlers ages 18 months to 4 years (some pages note up to age 6).\n* **Nature Academy:** A full-time, Cognia-accredited school program for children ages 3 through first grade.\n* **Camp Elachee:** Weeklong summer day camps running Monday through Friday in June and July for children in kindergarten through middle school.\n* **Homeschool Programs:** Monthly, hands-on science classes for homeschool families (overview materials list K-12, while dedicated homeschool pages indicate ages 6-12).\n\nTo check current session dates, availability, and online registration, you can visit Elachee’s main Camps & Programs page (elachee.org/camps-programs) or the individual program pages. What is your child's age or grade so I can help narrow down the best fit?",
-        "sources": [
-          {
-            "id": "web-camps-programs-b7368aab",
-            "title": "Camps & Programs",
-            "url": "https://elachee.org/camps-programs",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-camps-programs-sprouts-bb3f2bda",
-            "title": "Sprouts",
-            "url": "https://elachee.org/camps-programs/sprouts",
-            "sourceType": "official_website"
-          }
-        ],
-        "contactRecommended": false
-      }
-    },
-    {
-      "language": "en",
-      "question": "How do Elachee school field trips work for Pre-K through grade 12? What topics and formats are offered, and how does a teacher request a date?",
-      "response": {
-        "status": "answered",
-        "answer": "Elachee school field trips for Pre-K through grade 12 are designed to meet Georgia Standards of Excellence (GSE) through hands-on, place-based learning.\n\nFormats available include:\n* **On-Site Field Trips:** Held at Elachee in Chicopee Woods, featuring habitat exploration, live animal encounters, and guided trail activities.\n* **Elachee in Your Classroom (Outreach):** Brings interactive programs and native animals directly to schools located within 60 miles or one hour of the Gainesville campus.\n* **Floating Classroom:** Provides aquatic-study experiences on Lake Lanier from River Forks Park.\n\nPopular topics cover animal adaptations and wildlife, astronomy (seasonal Nov–Feb), geology and landforms, Indigenous People of Georgia history and ecology, plant science, and watersheds and water cycles (seasonal Mar–Nov).\n\nTo request a date, teachers should review the current program options and then use Elachee's online field trip request form available on their official website.",
-        "sources": [
-          {
-            "id": "web-field-trips-18f4e643",
-            "title": "Field Trips",
-            "url": "https://elachee.org/field-trips",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-field-trips-elachee-in-your-classroom-19622729",
-            "title": "Elachee in Your Classroom",
-            "url": "https://elachee.org/field-trips/elachee-in-your-classroom",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-field-trip-options-d72ca788",
-            "title": "Field Trip Options",
-            "url": "https://elachee.org/field-trip-options",
-            "sourceType": "official_website"
-          }
-        ],
-        "contactRecommended": false
-      }
-    },
-    {
-      "language": "en",
-      "question": "What's there for kids and families to do at Elachee—what exhibits, animal encounters, and outdoor activities are available?",
-      "response": {
-        "status": "answered",
-        "answer": "Elachee offers plenty of engaging, nature-powered activities for kids and families, combining indoor discovery with active outdoor adventures:\n\n* **Indoor Exhibits:** Explore *Space Encounters* for hands-on astronomy, *Woodland Wonders* to learn about Georgia's forests and wildlife habitats, and *The Cocoon* as a cozy sensory space for toddlers.\n* **Live Animal Encounters:** Come eye-to-eye with native animals, and visit on Saturdays when a naturalist is on-site for hands-on encounters with resident animal ambassadors.\n* **Outdoor Activities:** Hike nearly 12 miles of forested trails in the Chicopee Woods Nature Preserve, explore creek beds, check out giant games at the Creation Station, or borrow a Discovery Backpack for a trail scavenger hunt.\n\nWould you like details on admission prices or the best trails for families?",
-        "sources": [
-          {
-            "id": "web-home-a686d9ad",
-            "title": "Home",
-            "url": "https://elachee.org/",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-places-to-take-kids-for-fun-and-learning-de58d0e4",
-            "title": "Places to Take Kids for Fun and Learning",
-            "url": "https://elachee.org/places-to-take-kids-for-fun-and-learning",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-6-rainy-day-activities-for-kids-who-love-nature-084e15c9",
-            "title": "6 Rainy Day Activities for Kids Who Love Nature",
-            "url": "https://elachee.org/6-rainy-day-activities-for-kids-who-love-nature",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-visit-d7e65d48",
-            "title": "Visit",
-            "url": "https://elachee.org/visit",
-            "sourceType": "official_website"
-          }
-        ],
-        "contactRecommended": false
-      }
-    },
-    {
-      "language": "es",
-      "question": "¿Qué días y a qué horas abre Elachee Nature Science Center para ver sus exhibiciones, y cuáles son los horarios de los senderos de Chicopee Woods? Incluye por separado los costos de admisión y estacionamiento.",
-      "response": {
-        "status": "answered",
-        "answer": "Los horarios y tarifas de Elachee Nature Science Center y Chicopee Woods Nature Preserve son independientes:\n\n* **Elachee Nature Science Center (Visitor Center & Exhibits):** Abre de miércoles a viernes de 12 p.m. a 3 p.m. y los sábados de 10 a.m. a 4 p.m.; cierra de domingo a martes. La admisión general es de $10 por persona (de 4 años en adelante) y un máximo de $50 por familia, siendo gratuita para miembros.\n* **Chicopee Woods Nature Preserve (Hiking Trails):** Los senderos abren todos los días de 7 a.m. al atardecer. El acceso a los senderos es gratuito, pero el estacionamiento se cobra por separado ($5 por vehículo, $10 por furgonetas y autobuses, o $50 por pase anual; gratis para miembros).",
-        "sources": [
-          {
-            "id": "web-visit-d7e65d48",
-            "title": "Visit",
-            "url": "https://elachee.org/visit",
-            "sourceType": "official_website"
-          },
-          {
-            "id": "web-parking-admissions-b045aeb5",
-            "title": "Parking & Admissions",
-            "url": "https://elachee.org/parking-admissions",
-            "sourceType": "official_website"
-          }
-        ],
-        "contactRecommended": false
-      }
-    },
-    {
-      "language": "es",
-      "question": "¿Qué sendero de Chicopee Woods conviene para una caminata corta o con cochecito, y qué opciones hay para recorridos más largos? ¿Se permiten perros?",
-      "response": {
-        "status": "answered",
-        "answer": "Para una caminata corta y apta para cochecitos, el **Geiger Trail** es ideal, ya que es un sendero pavimentado de 0.4 millas que cuenta con quioscos de cuentos. También hay opciones breves como el Ed Dodd Loop (0.64 millas) o el Elachee Creek Loop (0.42 millas), aunque tienen tramos empinados.\n\nPara recorridos más largos, destacan el **Bridge Loop** (un circuito moderado de 2.91 millas con puente colgante), el **Lake Loop** (3 millas cerca del lago Chicopee) y el exigente **Chicopee Backcountry Trail** (4.26 millas, de punto a punto y con terreno escarpado).\n\nLos perros **sí están permitidos**, pero únicamente los **domingos** y deben ir con correa.",
-        "sources": [
-          {
-            "id": "web-visit-hiking-trails-ca925545",
-            "title": "Hiking Trails",
-            "url": "https://elachee.org/visit/hiking-trails",
-            "sourceType": "official_website"
-          }
-        ],
-        "contactRecommended": false
-      }
-    },
-    {
-      "language": "es",
-      "question": "¿Qué programa de Elachee se ajusta a la edad de mi hijo? Compara Sprouts, Nature Academy, Camp Elachee y Homeschool Programs, y dime dónde consultar las fechas y la inscripción actuales.",
-      "response": {
-        "status": "answered",
-        "answer": "Para saber qué programa se ajusta a la edad de tu hijo, puedes comparar las opciones principales de Elachee:\n\n* **Sprouts:** Dirigido a niños pequeños de 18 meses a 4 años acompañados por un adulto, enfocado en juegos de la naturaleza, canciones y exploración sensorial en días seleccionados.\n* **Nature Academy:** Una escuela de tiempo completo basada en la naturaleza y acreditada por Cognia, diseñada para niños de 3 años hasta el primer grado (durante todo el año académico).\n* **Camp Elachee:** Campamento diurno de verano de lunes a viernes (en junio y julio) con actividades al aire libre y excursiones, para niños desde Kindergarten hasta la escuela media.\n* **Homeschool Programs (Homeschool Days):** Clases mensuales de ciencias al aire libre para familias que practican educación en casa (las fuentes oficiales indican edades de 6 a 12 años o rango K-12 según la sección general).\n\nPara consultar las fechas específicas y realizar la inscripción actual, visita la página web oficial de Elachee en la sección de campamentos y programas (elachee.org/camps-programs) o revisa su calendario de eventos. ¿Qué edad tiene tu hijo para ayudarte a identificar la mejor opción?",
+        "answer": "Elachee offers several programs tailored to different age groups:\n\n* **Sprouts:** A caregiver-and-child nature play program for toddlers ages 18 months to 4 years featuring music, stories, and sensory exploration.\n* **Nature Academy:** A full-time, Cognia-accredited weekday school for children ages 3 through first grade.\n* **Camp Elachee:** Weeklong summer day camps running Monday through Friday in June and July for children in kindergarten through middle school.\n* **Homeschool Programs:** Monthly science field classes for homeschool families (sources mention K-12 or ages 6-12 depending on the specific track).\n\nTo check current session dates, availability, and online registration, please visit the official Elachee Camps and Programs page at elachee.org/camps-programs or check their events calendar. Which age group or program are you looking into for your child?",
         "sources": [
           {
             "id": "web-camps-programs-b7368aab",
@@ -193,22 +84,131 @@
       }
     },
     {
-      "language": "es",
-      "question": "¿Cómo son las excursiones escolares de Elachee para Pre-K hasta 12.º grado? ¿Qué temas y formatos ofrecen y cómo puede un docente solicitar una fecha?",
+      "language": "en",
+      "question": "How do Elachee school field trips work for Pre-K through grade 12? What topics and formats are offered, and how does a teacher request a date?",
       "response": {
         "status": "answered",
-        "answer": "Las excursiones escolares de Elachee para estudiantes de Pre-K hasta 12.° grado están diseñadas para alinearse con los Estándares de Excelencia de Georgia (GSE) mediante aprendizaje práctico al aire libre y encuentros con animales nativos.\n\nLos formatos principales son:\n* **Excursiones presenciales:** Se realizan en las instalaciones de Elachee en Chicopee Woods.\n* **Elachee en tu salón de clases:** Programa de extensión donde llevan lecciones interactivas y animales vivos directamente a las escuelas ubicadas a una distancia de hasta 60 millas o una hora del campus de Gainesville.\n* **Aula flotante (*Floating Classroom*):** Ofrece experiencias de estudio acuático en el lago Lanier desde el parque River Forks.\n\n**Temas populares:**\n* Vida silvestre y adaptaciones animales (Pre-K a 8.°)\n* Astronomía (K a 8.°), disponible estacionalmente de noviembre a febrero\n* Geología y formas terrestres (K a 8.°)\n* Historia, ecología y comprensión cultural de los pueblos indígenas de Georgia (3.° a 8.°)\n* Ciencia de las plantas y ecosistemas (Pre-K a 8.°)\n* Cuencas hidrográficas, ecosistemas acuáticos y ciclo del agua (Pre-K a 12.°), con programas acuáticos estacionales de marzo a noviembre\n\n**Cómo solicitar una fecha:**\nLos docentes pueden explorar las opciones de programas según el nivel de grado y utilizar el formulario oficial de solicitud de excursiones (*Plan Your Field Trip request form*) disponible en el sitio web de Elachee para coordinar las fechas.",
+        "answer": "Elachee offers standards-aligned programs for Pre-K through grade 12 mapped to the Georgia Standards of Excellence.\n\n* **Formats:** Choose from on-site hikes and labs in the Chicopee Woods Nature Preserve ($12–16/student), outreach programs brought to your school ($200+), Lake Lanier Floating Classroom aquatic studies ($18–22/student, March–November), and seasonal offerings like astronomy (November–February).\n* **Topics:** Programs cover wildlife and forest ecology with animal ambassadors, stream macroinvertebrate studies, geology, Discovery Dome astronomy, plant science, and Georgia's Indigenous cultures.\n* **How to Request:** Submit the online \"Request a Field Trip\" form with your school, grade level, group size, preferred dates, and program interests, and an Elachee team member will follow up to confirm availability, fit, and pricing.",
         "sources": [
           {
             "id": "web-field-trips-18f4e643",
             "title": "Field Trips",
             "url": "https://elachee.org/field-trips",
             "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "en",
+      "question": "What's there for kids and families to do at Elachee—what exhibits, animal encounters, and outdoor activities are available?",
+      "response": {
+        "status": "answered",
+        "answer": "Elachee offers plenty of engaging, family-friendly experiences, including interactive indoor exhibits, live animal encounters, and outdoor adventures.\n\n* **Indoor Exhibits:** Explore *Space Encounters* to learn about the universe, *Woodland Wonders* to discover Georgia's forest ecosystems and native wildlife, and *The Cocoon*, a sensory-friendly space designed for toddlers and caregivers.\n* **Live Animals:** See resident native species up close—including snakes, turtles, insects, and Nova the red-tailed hawk. Saturday visits often feature naturalists on-site for hands-on animal encounters.\n* **Outdoor Activities:** Families can hike the Chicopee Woods Nature Preserve trails (free and open daily from dawn to sunset), enjoy shaded picnic areas, and participate in seasonal programs like nature playgroups or family-friendly events.\n\nWould you like details on current admission pricing, exhibit hours, or upcoming family events?",
+        "sources": [
+          {
+            "id": "web-fun-things-to-do-with-kids-this-weekend-cdc467b9",
+            "title": "Looking for Fun Things to Do with Kids This Weekend?",
+            "url": "https://elachee.org/fun-things-to-do-with-kids-this-weekend",
+            "sourceType": "official_website"
           },
           {
-            "id": "web-field-trips-elachee-in-your-classroom-19622729",
-            "title": "Elachee in Your Classroom",
-            "url": "https://elachee.org/field-trips/elachee-in-your-classroom",
+            "id": "web-places-to-take-kids-for-fun-and-learning-de58d0e4",
+            "title": "Places to Take Kids for Fun and Learning",
+            "url": "https://elachee.org/places-to-take-kids-for-fun-and-learning",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-6-rainy-day-activities-for-kids-who-love-nature-084e15c9",
+            "title": "6 Rainy Day Activities for Kids Who Love Nature",
+            "url": "https://elachee.org/6-rainy-day-activities-for-kids-who-love-nature",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué días y a qué horas abre Elachee Nature Science Center para ver sus exhibiciones, y cuáles son los horarios de los senderos de Chicopee Woods? Incluye por separado los costos de admisión y estacionamiento.",
+      "response": {
+        "status": "answered",
+        "answer": "El Elachee Nature Science Center abre para ver sus exhibiciones de miércoles a viernes de 12:00 PM a 3:00 PM y los sábados de 10:00 AM a 4:00 PM (permanece cerrado de domingo a martes). Por su parte, los senderos de Chicopee Woods Nature Preserve están abiertos todos los días de 7:00 AM hasta el atardecer.\n\nLos costos son los siguientes:\n* **Admisión al centro de visitantes y exhibiciones:** $10 por persona (para mayores de 4 años), con un máximo de $50 por familia. La entrada es gratuita para los miembros de Elachee. El acceso a los senderos es gratuito.\n* **Estacionamiento de vehículos:** $5 por vehículo ($10 para furgonetas de 15 pasajeros y autobuses; el pase anual cuesta $50). Los miembros de Elachee reciben un pase de estacionamiento anual gratuito.",
+        "sources": [
+          {
+            "id": "web-hours-2bb0fb86",
+            "title": "Hours",
+            "url": "https://elachee.org/hours",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-parking-admissions-b045aeb5",
+            "title": "Parking & Admissions",
+            "url": "https://elachee.org/parking-admissions",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué sendero de Chicopee Woods conviene para una caminata corta o con cochecito, y qué opciones hay para recorridos más largos? ¿Se permiten perros?",
+      "response": {
+        "status": "answered",
+        "answer": "Para caminatas cortas o aptas para cochecitos, el **Geiger Trail** es ideal: un sendero pavimentado de aproximadamente 0.4 millas que cuenta con quioscos de cuentos infantiles. Otras opciones cortas incluyen el *Ed Dodd Loop* (0.64 millas), el *Elachee Creek Loop* (0.42 millas) y el *Ridge Trail* (0.35 millas), aunque estos tienen secciones empinadas.\n\nPara recorridos más largos, las opciones moderadas o avanzadas son:\n- **Bridge Loop:** Un circuito moderado de 2.91 millas que cruza cinco arroyos por puentes, incluido un puente colgante de 140 pies.\n- **Lake Loop:** Un circuito moderado de 3 millas cerca del lago Chicopee que cruza una presa de tierra y se cruza parcialmente con el *Bridge Loop*.\n- **Chicopee Backcountry Trail:** Un sendero de 4.26 millas de punto a punto (no es un circuito), catalogado de moderado a difícil debido a su terreno empinado y cruces de arroyos.\n\nSobre los perros, **se permiten únicamente los domingos**, siempre y cuando vayan con correa y se respeten las leyes locales.",
+        "sources": [
+          {
+            "id": "web-visit-hiking-trails-ca925545",
+            "title": "Hiking Trails",
+            "url": "https://elachee.org/visit/hiking-trails",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-about-us-81d1aaac",
+            "title": "About Us",
+            "url": "https://elachee.org/about-us",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Qué programa de Elachee se ajusta a la edad de mi hijo? Compara Sprouts, Nature Academy, Camp Elachee y Homeschool Programs, y dime dónde consultar las fechas y la inscripción actuales.",
+      "response": {
+        "status": "answered",
+        "answer": "Para saber qué programa se ajusta a la edad de tu hijo, puedes compararlos de la siguiente manera:\n\n* **Sprouts:** Dirigido a niños pequeños (de 18 meses a 4 años) junto a sus cuidadores. Son sesiones mensuales de juego en la naturaleza con música, cuentos y exploración sensorial.\n* **Nature Academy:** Una escuela de tiempo completo basada en la naturaleza y acreditada por Cognia, diseñada para niños de 3 años hasta primer grado, con clases de lunes a viernes durante el año académico.\n* **Camp Elachee:** Campamentos de verano de una semana (de lunes a viernes en junio y julio) para niños desde kindergarten hasta la escuela media, enfocados en aventuras al aire libre y ciencia.\n* **Homeschool Programs:** Clases mensuales de ciencias prácticas basadas en la naturaleza para familias que hacen educación en casa. Las fuentes oficiales varían entre K-12 o edades de 6 a 12 años según la sección.\n\nPara consultar las fechas actuales, la disponibilidad y realizar la inscripción, debes visitar la página oficial de campamentos y programas de Elachee en [elachee.org/camps-programs](https://elachee.org/camps-programs) o revisar las secciones específicas de cada programa en su sitio web. ¿Te gustaría que acloremos la edad exacta de tu hijo para ver qué opción le conviene más?",
+        "sources": [
+          {
+            "id": "web-camps-programs-b7368aab",
+            "title": "Camps & Programs",
+            "url": "https://elachee.org/camps-programs",
+            "sourceType": "official_website"
+          },
+          {
+            "id": "web-camps-programs-sprouts-bb3f2bda",
+            "title": "Sprouts",
+            "url": "https://elachee.org/camps-programs/sprouts",
+            "sourceType": "official_website"
+          }
+        ],
+        "contactRecommended": false
+      }
+    },
+    {
+      "language": "es",
+      "question": "¿Cómo son las excursiones escolares de Elachee para Pre-K hasta 12.º grado? ¿Qué temas y formatos ofrecen y cómo puede un docente solicitar una fecha?",
+      "response": {
+        "status": "answered",
+        "answer": "Las excursiones escolares de Elachee están diseñadas para apoyar los Estándares de Excelencia de Georgia (Georgia Standards of Excellence) desde preescolar (Pre-K) hasta el 12.º grado, guiadas por naturalistas expertos.\n\n**Temas principales:**\n*   **Vida silvestre y ecología forestal:** Identificación de árboles, capas del bosque, rastros de animales y encuentros cercanos con los embajadores animales de Elachee (Pre-K a 8.º grado).\n*   **Estudios de arroyos y cuencas:** Recolección, identificación y liberación de macroinvertebratos en el arroyo Walnut para evaluar la calidad del agua (4.º a 12.º grado).\n*   **Geología:** Investigación de rocas, minerales, fósiles y accidentes geográficos, incluyendo pruebas de rocas y la evolución de la superficie terrestre (2.º a 8.º grado).\n*   **Astronomía y plantas:** Programas estacionales que incluyen el planetario Discovery Dome y estudios de ecosistemas vegetales.\n\n**Formatos disponibles:**\n*   **Excursiones presenciales (*On-site*):** Caminatas guiadas, laboratorios y aprendizaje práctico en las instalaciones y senderos del Chicopee Woods Nature Preserve.\n*   **Aula flotante (*Floating Classroom*):** Programas de estudio acuático sobre la cuenca y el ciclo del agua a bordo en el lago Lanier (4.º a 12.º grado).\n*   **Elachee en su salón de clases (*Outreach*):** Programas de educación ambiental dirigidos por Elachee que se llevan directamente a las escuelas dentro de un radio de 60 millas.\n\n**Cómo solicitar una fecha:**\nLos docentes deben completar y enviar el formulario de solicitud en línea de excursiones (*Request a Field Trip*) en el sitio web de Elachee, proporcionando información sobre la escuela, el nivel de grado, el tamaño del grupo, las fechas preferidas y los intereses del programa. Un miembro del equipo se pondrá en contacto para confirmar la disponibilidad, el ajuste del programa y los precios actuales. Debido a la alta demanda en primavera y otoño, se recomienda realizar la solicitud con anticipación.",
+        "sources": [
+          {
+            "id": "web-field-trips-18f4e643",
+            "title": "Field Trips",
+            "url": "https://elachee.org/field-trips",
             "sourceType": "official_website"
           }
         ],
@@ -220,14 +220,8 @@
       "question": "¿Qué pueden hacer las familias en Elachee, con exhibiciones, animales y actividades al aire libre?",
       "response": {
         "status": "answered",
-        "answer": "En Elachee, las familias pueden disfrutar de una gran variedad de experiencias educativas y recreativas al aire libre y bajo techo:\n\n* **Exhibiciones interactivas:** Visitar espacios como *Woodland Wonders* para aprender sobre la naturaleza local, *Space Encounters* para explorar la ciencia espacial, o *The Cocoon*, un área sensorial diseñada para los más pequeños.\n* **Encuentros con animales:** Conocer de cerca a la fauna local, especialmente los sábados, cuando se organizan encuentros con animales vivos y programas especiales.\n* **Actividades al aire libre:** Recorrer casi 12 millas de senderos boscosos adaptados para toda la familia (como el sendero autoguiado Dodd Loop), explorar arroyos, observar aves y buscar rastros de la naturaleza.\n* **Diversión adicional:** Participar en búsquedas del tesoro con mochilas de descubrimiento (*Discovery Backpacks*), construir fuertes con ramas o descansar en las zonas de pícnic.",
+        "answer": "En Elachee, las familias pueden disfrutar de una gran variedad de experiencias prácticas y educativas en la naturaleza:\n\n* **Exhibiciones y encuentros con animales:** Explorar exhibiciones interactivas sobre ecosistemas, ver animales en vivo de cerca y participar en programas especiales.\n* **Actividades al aire libre:** Caminar por los senderos de Chicopee Woods, pedir prestada una mochila de descubrimientos (*Discovery Backpack*) para hacer búsquedas del tesoro, construir fuertes de ramas o jugar en la Estación de Creación (*Creation Station*).\n* **Zonas de descanso:** Disfrutar de un pícnic en las áreas con sombra, en el patio del Centro de Visitantes o en la plataforma de lectura *Nature Nook*.\n\nTenga en cuenta que los senderos de la reserva natural abren todos los días de 7:00 a. m. a la puesta del sol, mientras que Elachee Nature Science Center y sus exhibiciones operan de miércoles a viernes de 12:00 p. m. a 3:00 p. m. y los sábados de 10:00 a. m. a 4:00 p. m. (cerrado de domingo a martes).",
         "sources": [
-          {
-            "id": "web-places-to-take-kids-for-fun-and-learning-de58d0e4",
-            "title": "Places to Take Kids for Fun and Learning",
-            "url": "https://elachee.org/places-to-take-kids-for-fun-and-learning",
-            "sourceType": "official_website"
-          },
           {
             "id": "web-fun-things-to-do-with-kids-this-weekend-cdc467b9",
             "title": "Looking for Fun Things to Do with Kids This Weekend?",
