@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://elachee.org",
-  "crawledAt": "2026-12-13T01:54:58.979Z",
+  "crawledAt": "2026-12-13T02:09:47.534Z",
   "maxPages": 150,
   "indexedPages": [
     {
@@ -639,10 +639,6 @@
       "reason": "Extracted content looked incomplete; previous approved content was retained."
     }
   ],
-  "approvedRemovedPages": [
-    "https://elachee.org/field-trips/elachee-in-your-classroom",
-    "https://elachee.org/field-trips/floating-classroom",
-    "https://elachee.org/our-team"
-  ],
+  "approvedRemovedPages": [],
   "totalIndexed": 78
 }

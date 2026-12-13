@@ -7,9 +7,5 @@
       "reason": "Extracted content looked incomplete; previous approved content was retained."
     }
   ],
-  "approvedRemovedPages": [
-    "https://elachee.org/field-trips/elachee-in-your-classroom",
-    "https://elachee.org/field-trips/floating-classroom",
-    "https://elachee.org/our-team"
-  ]
+  "approvedRemovedPages": []
 }

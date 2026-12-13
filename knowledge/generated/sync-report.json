@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-13T01:56:03.924Z",
+  "preparedAt": "2026-12-13T02:09:47.863Z",
   "successfullyIndexedPages": [
     {
       "id": "web-home-a686d9ad",
@@ -636,11 +636,7 @@
       "reason": "Extracted content looked incomplete; previous approved content was retained."
     }
   ],
-  "approvedRemovedPages": [
-    "https://elachee.org/field-trips/elachee-in-your-classroom",
-    "https://elachee.org/field-trips/floating-classroom",
-    "https://elachee.org/our-team"
-  ],
+  "approvedRemovedPages": [],
   "pendingFaqEntries": [],
   "pendingFaqWebsiteMatches": [],
   "conflictingInformation": [],
