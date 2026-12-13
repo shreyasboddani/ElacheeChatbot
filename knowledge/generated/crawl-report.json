@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://elachee.org",
-  "crawledAt": "2026-12-13T01:36:24.554Z",
+  "crawledAt": "2026-12-13T01:54:58.979Z",
   "maxPages": 150,
   "indexedPages": [
     {
@@ -208,18 +208,6 @@
       "fetchedAt": "2026-12-13T01:32:59.731Z"
     },
     {
-      "id": "web-field-trips-elachee-in-your-classroom-19622729",
-      "title": "Elachee in Your Classroom",
-      "url": "https://elachee.org/field-trips/elachee-in-your-classroom",
-      "fetchedAt": "2026-09-22T19:11:38.685Z"
-    },
-    {
-      "id": "web-field-trips-floating-classroom-60f1d79d",
-      "title": "Floating Classroom",
-      "url": "https://elachee.org/field-trips/floating-classroom",
-      "fetchedAt": "2026-09-22T19:11:37.816Z"
-    },
-    {
       "id": "web-fun-things-to-do-for-adults-in-north-georgia-bfbf4866",
       "title": "Fun Things to Do for Adults in North Georgia",
       "url": "https://elachee.org/fun-things-to-do-for-adults-in-north-georgia",
@@ -260,12 +248,6 @@
       "title": "Memberships",
       "url": "https://elachee.org/memberships",
       "fetchedAt": "2026-12-13T01:33:17.752Z"
-    },
-    {
-      "id": "web-our-team-53fa8ebe",
-      "title": "Our Team",
-      "url": "https://elachee.org/our-team",
-      "fetchedAt": "2026-09-22T19:11:32.913Z"
     },
     {
       "id": "web-parking-admissions-b045aeb5",
@@ -494,24 +476,12 @@
     {
       "url": "https://elachee.org/join-our-team",
       "reason": "Extracted content looked incomplete; previous approved content was retained."
-    },
-    {
-      "url": "https://elachee.org/our-team",
-      "reason": "HTTP 404"
     }
   ],
   "duplicatePages": [
     {
       "url": "https://elachee.org/resources/hours",
       "duplicateOf": "https://elachee.org/hours"
-    },
-    {
-      "url": "https://elachee.org/field-trips-archive/elachee-in-your-classroom",
-      "duplicateOf": "https://elachee.org/field-trips-archive/elachee-in-your-classroom"
-    },
-    {
-      "url": "https://elachee.org/field-trips-archive/floating-classroom",
-      "duplicateOf": "https://elachee.org/field-trips-archive/floating-classroom"
     },
     {
       "url": "https://elachee.org/category/campus-features",
@@ -665,22 +635,14 @@
   "blockedPages": [],
   "retainedPages": [
     {
-      "url": "https://elachee.org/field-trips/elachee-in-your-classroom",
-      "reason": "The page was not successfully revalidated; previous approved content was retained."
-    },
-    {
-      "url": "https://elachee.org/field-trips/floating-classroom",
-      "reason": "The page was not successfully revalidated; previous approved content was retained."
-    },
-    {
       "url": "https://elachee.org/join-our-team",
       "reason": "Extracted content looked incomplete; previous approved content was retained."
-    },
-    {
-      "url": "https://elachee.org/our-team",
-      "reason": "HTTP 404"
     }
   ],
-  "approvedRemovedPages": [],
-  "totalIndexed": 81
+  "approvedRemovedPages": [
+    "https://elachee.org/field-trips/elachee-in-your-classroom",
+    "https://elachee.org/field-trips/floating-classroom",
+    "https://elachee.org/our-team"
+  ],
+  "totalIndexed": 78
 }

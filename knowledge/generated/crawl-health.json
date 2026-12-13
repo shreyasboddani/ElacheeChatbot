@@ -1,23 +1,15 @@
 {
   "maxPages": 150,
-  "totalIndexed": 81,
+  "totalIndexed": 78,
   "retainedPages": [
-    {
-      "url": "https://elachee.org/field-trips/elachee-in-your-classroom",
-      "reason": "The page was not successfully revalidated; previous approved content was retained."
-    },
-    {
-      "url": "https://elachee.org/field-trips/floating-classroom",
-      "reason": "The page was not successfully revalidated; previous approved content was retained."
-    },
     {
       "url": "https://elachee.org/join-our-team",
       "reason": "Extracted content looked incomplete; previous approved content was retained."
-    },
-    {
-      "url": "https://elachee.org/our-team",
-      "reason": "HTTP 404"
     }
   ],
-  "approvedRemovedPages": []
+  "approvedRemovedPages": [
+    "https://elachee.org/field-trips/elachee-in-your-classroom",
+    "https://elachee.org/field-trips/floating-classroom",
+    "https://elachee.org/our-team"
+  ]
 }

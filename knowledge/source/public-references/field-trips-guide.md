@@ -1,12 +1,28 @@
-Elachee school field trips serve Pre-K through grade 12 and are designed around Georgia Standards of Excellence. On-site programs offer hands-on outdoor learning about animals, astronomy, geology, Indigenous People of Georgia, plants, and water; some programs include live animal encounters.
+Elachee school field trips serve Preschool (Pre-K) through grade 12 and are mapped to the Georgia Standards of Excellence. Most take place inside the 1,440-acre Chicopee Woods Nature Preserve and are guided by Elachee naturalists. Most programs are two hours.
 
-## Formats and seasonality
+## Formats
 
-- On-site field trips take place at Elachee in Chicopee Woods.
-- Elachee in Your Classroom/outreach brings selected programs to a school. Elachee says its service area is within 60 miles or one hour of its Gainesville campus; additional fees may apply.
-- The Floating Classroom offers Lake Lanier aquatic-study experiences from River Forks Park.
-- Some astronomy programs are offered November through February. Some water programs are offered March through November. Check each program's current listing for exact dates and availability.
+- On-site field trips: guided hikes, labs, and hands-on science on Elachee's campus and trails. Preschool through 12th grade. Published pricing: $12–16 per student.
+- Elachee in Your Classroom (outreach): Elachee brings hands-on environmental education, including live animal ambassadors, to schools. Grades 1 through 8. Published pricing: starting at $200 per 1-hour program. Service area is within 60 miles or one hour of Elachee's Gainesville campus; a travel fee applies.
+- Floating Classroom: Lake Lanier aquatic-study programs at River Forks Park covering watersheds, water quality, and aquatic ecosystems. Grades 4 through 12. 2-hour and 3-hour options. Available March through November. Published pricing: $18–22 per student.
+- Seasonal programs: grades 1 through 12; pricing varies by program. Astronomy runs November–February, Lake and Stream runs March–November, and Green and Growing runs March–May.
 
-To plan a school trip, choose a topic and grade-level program, review the current Field Trip Options, then use Elachee's Plan Your Field Trip request form to ask about dates. Do not guess pricing, availability, or booking confirmation; those details must come from Elachee's current registration or staff.
+## Program topics
+
+- Wildlife and forest ecology, with animal ambassador encounters (Pre-K–8th grade)
+- Stream study in Walnut Creek: catch, identify, and release macroinvertebrates (4th–12th grade)
+- Geology: rocks, minerals, fossils, and landforms (2nd–8th grade)
+- Astronomy in the Discovery Dome planetarium (2nd–8th grade)
+- Plants: growth, reproduction, and ecosystems (Pre-K–5th grade)
+- Georgia's Indigenous cultures (2nd grade)
+
+## Planning and logistics
+
+- To book, submit Elachee's Request a Field Trip form with the school, grade level, group size, preferred dates, and program interests. An Elachee team member follows up to confirm availability, program fit, and current pricing. Spring and fall dates fill quickly, so early requests are recommended.
+- Transportation is the visiting school's responsibility; bus parking is available on site.
+- Closed-toe shoes and weather-appropriate clothing are recommended. Outdoor picnic tables are available for lunch.
+- Chaperone ratios depend on grade level and group size. Outdoor programs may be adjusted for weather. Some financial assistance may be available for eligible schools; contact Elachee.
+
+The prices above are Elachee's published ranges. Exact pricing, availability, and booking confirmation must come from Elachee staff after a request; do not promise a specific date or final price.
 
 Official overview and request form: https://elachee.org/field-trips

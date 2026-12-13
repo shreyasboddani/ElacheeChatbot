@@ -340,26 +340,6 @@
     "priority": 50
   },
   {
-    "id": "web-field-trips-elachee-in-your-classroom-19622729",
-    "fileName": "website__web-field-trips-elachee-in-your-classroom-19622729.md",
-    "documentPath": "knowledge/generated/prepared/website__web-field-trips-elachee-in-your-classroom-19622729.md",
-    "title": "Elachee in Your Classroom",
-    "url": "https://elachee.org/field-trips/elachee-in-your-classroom",
-    "fetchedAt": "2026-09-22T19:11:38.685Z",
-    "sourceType": "official_website",
-    "priority": 50
-  },
-  {
-    "id": "web-field-trips-floating-classroom-60f1d79d",
-    "fileName": "website__web-field-trips-floating-classroom-60f1d79d.md",
-    "documentPath": "knowledge/generated/prepared/website__web-field-trips-floating-classroom-60f1d79d.md",
-    "title": "Floating Classroom",
-    "url": "https://elachee.org/field-trips/floating-classroom",
-    "fetchedAt": "2026-09-22T19:11:37.816Z",
-    "sourceType": "official_website",
-    "priority": 50
-  },
-  {
     "id": "web-fun-things-to-do-for-adults-in-north-georgia-bfbf4866",
     "fileName": "website__web-fun-things-to-do-for-adults-in-north-georgia-bfbf4866.md",
     "documentPath": "knowledge/generated/prepared/website__web-fun-things-to-do-for-adults-in-north-georgia-bfbf4866.md",
@@ -426,16 +406,6 @@
     "title": "Memberships",
     "url": "https://elachee.org/memberships",
     "fetchedAt": "2026-12-13T01:33:17.752Z",
-    "sourceType": "official_website",
-    "priority": 50
-  },
-  {
-    "id": "web-our-team-53fa8ebe",
-    "fileName": "website__web-our-team-53fa8ebe.md",
-    "documentPath": "knowledge/generated/prepared/website__web-our-team-53fa8ebe.md",
-    "title": "Our Team",
-    "url": "https://elachee.org/our-team",
-    "fetchedAt": "2026-09-22T19:11:32.913Z",
     "sourceType": "official_website",
     "priority": 50
   },
@@ -867,7 +837,7 @@
     "url": "https://elachee.org/field-trips",
     "sourceType": "official_reference",
     "priority": 90,
-    "contentHash": "54807d66877b0131bc149369cedcc115b6cb31bc7fd2473bf9556474572882fd"
+    "contentHash": "296fa818a419bae48b113864c0885e1570ffb42e9a5c563c21b4d09fdb8db871"
   },
   {
     "id": "events-guide",
