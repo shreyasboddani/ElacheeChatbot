@@ -133,58 +133,13 @@ Searching for fun things to do for adults often leads to crowded attractions, bu
 
 ## Relevant official links
 
-- Hours: https://elachee.org/resources/hours
-- Parking & Admissions: https://elachee.org/resources/parking-admissions
-- Directions: https://elachee.org/resources/directions
-- Memberships: https://elachee.org/memberships
-- Corporate Partnerships: https://elachee.org/corporate-partnerships
-- Donate: https://elachee.org/donate
-- Sponsors: https://elachee.org/sponsors
-- https://elachee.org/: https://elachee.org/
-- Home: https://elachee.org/
-- Visit: https://elachee.org/visit
-- Exhibits & Attractions: https://elachee.org/visit/exhibits-attractions
-- Hiking Trails: https://elachee.org/visit/hiking-trails
-- Elachee for Grown-Ups: https://elachee.org/visit/elachee-for-grown-ups
-- Camps & Programs: https://elachee.org/camps-programs
-- Nature Academy: https://elachee.org/camps-programs/nature-academy
-- Camp Elachee: https://elachee.org/camps-programs/camp-elachee
-- Sprouts: https://elachee.org/camps-programs/sprouts
-- Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
-- Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
-- Events & Parties: https://elachee.org/events-parties
-- Signature Events: https://elachee.org/events-parties/signature-events
-- Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival
-- Camp Elachee for Adults: https://elachee.org/events-parties/signature-events/camp-elachee-for-adults
-- Corporate Retreats & Events: https://elachee.org/events-parties/corporate-retreats-events
-- Birthday Parties: https://elachee.org/events-parties/birthday-parties
-- Resources: https://elachee.org/resources
-- Trail Map: https://elachee.org/resources/trail-map
-- FAQs: https://elachee.org/
-- Video Library: https://elachee.org/resources/video-library
-- Blog: https://elachee.org/blog
-- Contact Us: https://elachee.org/resources/contact-us
-- Join Our Team: https://elachee.org/join-our-team
-- Volunteer: https://elachee.org/volunteer
-- Become A Sponsor: https://elachee.org/sponsors/become-a-sponsor
-- Review Us: https://elachee.org/resources/review-us
-- Become a Member: https://elachee.org/memberships
 - https://elachee.org/fun-things-to-do-with-kids-this-weekend: https://elachee.org/fun-things-to-do-with-kids-this-weekend
 - Back to top: https://elachee.org/fun-things-to-do-with-kids-this-weekend
 - Activities / Events: https://elachee.org/category/activities-events
 - Campus Features: https://elachee.org/category/campus-features
-- family-friendly activities: https://elachee.org/visit/exhibits-attractions
-- fun things to do with kids near me: https://elachee.org/events-parties
-- easy hikes near me: https://elachee.org/visit/exhibits-attractions
 - Places to Take Kids for Fun and Learning: https://elachee.org/places-to-take-kids-for-fun-and-learning
 - Field Trip Ideas for Georgia Classrooms: https://elachee.org/field-trip-ideas-for-georgia-classrooms
 - Fun Things to Do for Adults in North Georgia: https://elachee.org/fun-things-to-do-for-adults-in-north-georgia
-- Discovery Saturdays: https://elachee.org/blog
-- Events: https://elachee.org/blog
-- Hiking: https://elachee.org/blog
-- Trails: https://elachee.org/blog
 - Activities / Events
 Campus Features
 Educational Topics
@@ -202,6 +157,3 @@ Campus Features
 Fun Things to Do for Adults in North Georgia
 Searching for fun things to do for adults often leads to crowded attractions, busy restaurants, or events that feel more hectic than relaxing. But sometimes the best way to spend your […]
 February 11, 2026: https://elachee.org/fun-things-to-do-for-adults-in-north-georgia
-- About Us: https://elachee.org/about-us
-- Privacy Policy: https://elachee.org/privacy-policy
-- Sitemap: https://elachee.org/sitemap

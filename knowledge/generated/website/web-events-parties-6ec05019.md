@@ -3,7 +3,7 @@
 Source ID: web-events-parties-6ec05019
 Source type: official_website
 Canonical URL: https://elachee.org/events-parties
-Fetched at: 2026-09-22T19:11:27.507Z
+Fetched at: 2026-12-13T01:32:19.662Z
 
 ## Page content
 
@@ -102,8 +102,8 @@ You’re helping protect 1,440 acres of forest, support environmental education,
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

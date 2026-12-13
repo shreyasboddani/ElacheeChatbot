@@ -3,7 +3,7 @@
 Source ID: web-parking-admissions-b045aeb5
 Source type: official_website
 Canonical URL: https://elachee.org/parking-admissions
-Fetched at: 2026-09-22T19:11:34.685Z
+Fetched at: 2026-12-13T01:33:20.758Z
 
 ## Page content
 
@@ -97,8 +97,8 @@ Discover all the benefits of membership
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

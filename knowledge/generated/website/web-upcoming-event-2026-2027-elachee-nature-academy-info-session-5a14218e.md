@@ -3,7 +3,7 @@
 Source ID: web-upcoming-event-2026-2027-elachee-nature-academy-info-session-5a14218e
 Source type: official_website
 Canonical URL: https://elachee.org/upcoming-event/2026-2027-elachee-nature-academy-info-session
-Fetched at: 2026-09-22T19:34:41.803Z
+Fetched at: 2026-12-13T01:34:22.718Z
 
 ## Page content
 
@@ -97,8 +97,8 @@ Category: General Admission
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

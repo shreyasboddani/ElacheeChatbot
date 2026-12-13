@@ -3,7 +3,7 @@
 Source ID: web-upcoming-event-sips-and-stars-4874a824
 Source type: official_website
 Canonical URL: https://elachee.org/upcoming-event/sips-and-stars
-Fetched at: 2026-09-22T19:34:35.515Z
+Fetched at: 2026-12-13T01:34:28.054Z
 
 ## Page content
 
@@ -103,8 +103,8 @@ Category: General Admission
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

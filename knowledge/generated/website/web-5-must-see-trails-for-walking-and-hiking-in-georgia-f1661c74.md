@@ -3,7 +3,7 @@
 Source ID: web-5-must-see-trails-for-walking-and-hiking-in-georgia-f1661c74
 Source type: official_website
 Canonical URL: https://elachee.org/5-must-see-trails-for-walking-and-hiking-in-georgia
-Fetched at: 2026-09-22T19:11:32.015Z
+Fetched at: 2026-12-13T01:31:50.469Z
 
 ## Page content
 
@@ -114,8 +114,8 @@ Related Articles
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

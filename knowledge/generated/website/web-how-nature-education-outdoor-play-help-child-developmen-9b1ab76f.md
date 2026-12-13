@@ -3,7 +3,7 @@
 Source ID: web-how-nature-education-outdoor-play-help-child-developmen-9b1ab76f
 Source type: official_website
 Canonical URL: https://elachee.org/how-nature-education-outdoor-play-help-child-developmen
-Fetched at: 2026-09-22T19:11:30.652Z
+Fetched at: 2026-12-13T01:33:14.889Z
 
 ## Page content
 
@@ -119,8 +119,8 @@ Related Articles
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

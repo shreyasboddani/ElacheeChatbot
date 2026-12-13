@@ -3,7 +3,7 @@
 Source ID: web-donate-81a84e91
 Source type: official_website
 Canonical URL: https://elachee.org/donate
-Fetched at: 2026-11-13T17:15:56.942Z
+Fetched at: 2026-12-13T01:32:17.992Z
 
 ## Page content
 
@@ -115,8 +115,8 @@ Every gift helps a child find wonder, a family find connection, and a new genera
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

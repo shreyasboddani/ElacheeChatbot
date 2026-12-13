@@ -3,7 +3,7 @@
 Source ID: web-memberships-2a3ecf3e
 Source type: official_website
 Canonical URL: https://elachee.org/memberships
-Fetched at: 2026-10-17T13:00:48.592Z
+Fetched at: 2026-12-13T01:33:17.752Z
 
 ## Page content
 
@@ -119,8 +119,8 @@ A Elachee Nature Science Center membership is a way to stay connected, support e
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

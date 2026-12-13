@@ -3,7 +3,7 @@
 Source ID: web-events-parties-birthday-parties-5859ebc5
 Source type: official_website
 Canonical URL: https://elachee.org/events-parties/birthday-parties
-Fetched at: 2026-09-22T19:11:40.538Z
+Fetched at: 2026-12-13T01:32:21.414Z
 
 ## Page content
 
@@ -105,8 +105,8 @@ Because nothing says “happy birthday” like a turtle, a trail, and a little w
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival

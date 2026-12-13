@@ -127,9 +127,67 @@ function resolvePublicReferencePath(
   return resolved;
 }
 
-function websiteMarkdown(source: WebsiteSource): string {
+/**
+ * Links that appear on most crawled pages are the site's header/footer menus.
+ * Repeating them in every prepared document adds nothing page-specific, and a
+ * single menu edit on elachee.org would otherwise rewrite nearly every
+ * document and trip the refresh workflow's bounded-change safety limit.
+ */
+export const SITE_WIDE_LINK_SHARE = 0.5;
+const SITE_WIDE_LINK_MIN_PAGES = 5;
+
+export function siteWideLinkUrls(sources: WebsiteSource[]): Set<string> {
+  const pageCounts = new Map<string, number>();
+  for (const source of sources) {
+    for (const url of new Set(source.links.map((link) => link.url))) {
+      pageCounts.set(url, (pageCounts.get(url) ?? 0) + 1);
+    }
+  }
+  const threshold = Math.max(
+    SITE_WIDE_LINK_MIN_PAGES,
+    Math.ceil(sources.length * SITE_WIDE_LINK_SHARE),
+  );
+  return new Set(
+    [...pageCounts]
+      .filter(([, count]) => count >= threshold)
+      .map(([url]) => url),
+  );
+}
+
+function normalizedPath(url: string): string {
+  try {
+    return new URL(url).pathname.replace(/\/+$/, "") || "/";
+  } catch {
+    return url;
+  }
+}
+
+export function isHomepageSource(source: WebsiteSource): boolean {
+  return normalizedPath(source.canonicalUrl) === "/";
+}
+
+/**
+ * Page-specific links stay on every page. The site-wide menu links are kept
+ * once, on the homepage document, so they remain searchable.
+ */
+export function websiteMarkdown(
+  source: WebsiteSource,
+  siteWideLinks: ReadonlySet<string> = new Set(),
+  siteWideLinkLabels: ReadonlyMap<string, string> = new Map(),
+): string {
   const headings = source.headings.map((heading) => `- ${heading}`).join("\n");
-  const links = source.links
+  const homepage = isHomepageSource(source);
+  const pageLinks = homepage
+    ? source.links
+    : source.links.filter((link) => !siteWideLinks.has(link.url));
+  const ownUrls = new Set(pageLinks.map((link) => link.url));
+  const extraNavigationLinks = homepage
+    ? [...siteWideLinks]
+        .filter((url) => !ownUrls.has(url))
+        .sort()
+        .map((url) => ({ label: siteWideLinkLabels.get(url) ?? url, url }))
+    : [];
+  const links = [...pageLinks, ...extraNavigationLinks]
     .map((link) => `- ${link.label}: ${link.url}`)
     .join("\n");
   return [
@@ -328,10 +386,23 @@ export async function prepareKnowledge(root = process.cwd()) {
   await mkdir(srcGeneratedDir, { recursive: true });
 
   const manifest: SourceManifestEntry[] = [];
+  const siteWideLinks = siteWideLinkUrls(websiteSources);
+  const siteWideLinkLabels = new Map<string, string>();
+  for (const source of websiteSources) {
+    for (const link of source.links) {
+      if (siteWideLinks.has(link.url) && !siteWideLinkLabels.has(link.url)) {
+        siteWideLinkLabels.set(link.url, link.label);
+      }
+    }
+  }
   for (const source of websiteSources) {
     const fileName = `website__${source.id}.md`;
     const relativePath = `knowledge/generated/prepared/${fileName}`;
-    await writeFile(path.join(preparedDir, fileName), websiteMarkdown(source), "utf8");
+    await writeFile(
+      path.join(preparedDir, fileName),
+      websiteMarkdown(source, siteWideLinks, siteWideLinkLabels),
+      "utf8",
+    );
     const conflictingTopics = conflictingTopicsForWebsiteSource(source);
     manifest.push({
       id: source.id,

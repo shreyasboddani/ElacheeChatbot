@@ -3,7 +3,7 @@
 Source ID: web-visit-elachee-for-grown-ups-2e62e0a8
 Source type: official_website
 Canonical URL: https://elachee.org/visit/elachee-for-grown-ups
-Fetched at: 2026-09-22T19:11:38.251Z
+Fetched at: 2026-12-13T01:33:42.814Z
 
 ## Page content
 
@@ -98,8 +98,8 @@ Every moment you spend here supports a greater mission, helping protect 1,440 ac
 - Sprouts: https://elachee.org/camps-programs/sprouts
 - Homeschool Programs: https://elachee.org/camps-programs/homeschool-programs
 - Field Trips: https://elachee.org/field-trips
-- Elachee in Your Classroom: https://elachee.org/field-trips/elachee-in-your-classroom
-- Floating Classroom: https://elachee.org/field-trips/floating-classroom
+- Elachee in Your Classroom: https://elachee.org/field-trips-archive/elachee-in-your-classroom
+- Floating Classroom: https://elachee.org/field-trips-archive/floating-classroom
 - Events & Parties: https://elachee.org/events-parties
 - Signature Events: https://elachee.org/events-parties/signature-events
 - Wildlife Festival: https://elachee.org/events-parties/signature-events/wildlife-festival
