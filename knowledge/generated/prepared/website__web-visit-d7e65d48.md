@@ -94,6 +94,13 @@ Hours
 Wed-Fri: 12 PM – 3 PM
 Sat: 10 AM – 4 PM
 Sun, Mon & Tues: CLOSED
+Elachee will observe the following 2026 holiday closures:
+Friday, December 18th
+Thursday, December 24th
+Friday, December 25th
+Saturday, December 26th
+Thursday, December 31st
+Friday, January 1st
 Open daily,
 7 AM – Sunset
 Admission

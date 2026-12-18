@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-13T02:09:47.863Z",
+  "preparedAt": "2026-12-18T15:52:00.820Z",
   "successfullyIndexedPages": [
     {
       "id": "web-home-a686d9ad",
@@ -221,7 +221,7 @@
       "id": "web-hours-2bb0fb86",
       "title": "Hours",
       "url": "https://elachee.org/hours",
-      "fetchedAt": "2026-12-13T01:33:10.760Z"
+      "fetchedAt": "2026-12-18T15:49:57.804Z"
     },
     {
       "id": "web-how-a-weekly-nature-walk-can-boost-your-wellbeing-65985303",
@@ -317,7 +317,7 @@
       "id": "web-visit-d7e65d48",
       "title": "Visit",
       "url": "https://elachee.org/visit",
-      "fetchedAt": "2026-12-13T01:33:40.575Z"
+      "fetchedAt": "2026-12-18T15:50:24.016Z"
     },
     {
       "id": "web-visit-elachee-for-grown-ups-2e62e0a8",

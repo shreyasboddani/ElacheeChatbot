@@ -75,7 +75,13 @@ Hours
 Elachee Nature Science Center
 Visitor Center & Exhibits
 For more information on General Admission and tickets, please see our calendar.
-*Opening hours and days may differ during school holidays. Please check our events calendar for special opening dates.
+Elachee will observe the following 2026 holiday closures:
+Friday, December 18th
+Thursday, December 24th
+Friday, December 25th
+Saturday, December 26th
+Thursday, December 31st
+Friday, January 1st
 Hiking Trails
 Chicopee Woods Nature Preserve
 Enjoy over 12 miles of trails through forest, streams, and wetlands. Trailhead parking available near the Visitor Center and at Chicopee Lake.
